@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Xcode user state
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.pbxuser
+
+# Derived data & build products
+DerivedData/
+build/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# CocoaPods / Carthage (not used now, keep ignored for safety)
+Pods/
+Carthage/
+Rome/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# Logs
+*.log
